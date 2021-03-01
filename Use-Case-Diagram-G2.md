@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/skellyr/grocery/main/pics/use-case-1.png)
