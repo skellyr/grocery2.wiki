@@ -4,4 +4,4 @@
 
 [Use Case Diagram G2](https://github.com/skellyr/grocery2/wiki/Use-Case-Diagram-G2)
 
-[Improved Use-Case Diagram])https://github.com/skellyr/grocery2/wiki/Improved-Use-Case-Diagram)
+[Improved Use-Case Diagram](https://github.com/skellyr/grocery2/wiki/Improved-Use-Case-Diagram)
