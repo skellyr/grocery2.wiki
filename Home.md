@@ -1,1 +1,1 @@
-Welcome to the grocery2 wiki!
+[Functional Requirements Document](https://github.com/skellyr/grocery2/wiki/Functional-Requirements-Document)
